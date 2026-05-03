@@ -50,8 +50,8 @@ python capturar_posicao_mouse.py
 
 - O projeto foi feito para estudo e prática de automação.
 - As coordenadas dos cliques podem mudar dependendo da tela.
-- Antes de testar, troque o e-mail e a senha no código pelos seus dados.
-- Não é recomendado publicar credenciais reais no GitHub.
+- Credenciais reais não devem ser publicadas no GitHub.
+- O ideal é usar variáveis de ambiente ou um arquivo `.env` não versionado para login e senha.
 
 ## Possíveis melhorias
 
